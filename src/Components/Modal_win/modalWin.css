@@ -1,0 +1,167 @@
+/* .modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, .2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    backdrop-filter: blur(7px);
+}
+
+.modal {
+    background-color: white;
+    padding: 20px;
+    max-width: 400px;
+    width: 90%;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #FF5F00;
+    padding: 26px 70px;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    border-radius: 16px;
+    cursor: pointer;
+}
+
+h2 {
+    border-bottom: 2px solid #B4B4B4;
+}
+ */
+
+
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, .2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    backdrop-filter: blur(7px);
+}
+
+.modal {
+    background-color: white;
+    padding: 40px 32px;
+    max-width: 800px; /* Увеличил ширину для трех колонок */
+    width: 95%;
+    max-height: 90vh; /* Чтобы модалка не вылезала за экран */
+    overflow-y: auto; /* Прокрутка, если контента много */
+    border-radius: 8px;
+    position: relative;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 2px solid #B4B4B4;
+    padding-bottom: 16px;
+    margin-bottom: 20px;
+}
+
+/* .close-btn {
+    height: 20px;
+    width: 20px;
+    position: absolute;
+    right: 20px;
+    background: none;
+    border: none;
+    line-height: 100%;
+    cursor: pointer;
+} */
+
+.close-btn {
+     width: 20px;
+    height: 20px;
+
+    position: absolute;
+    right: 32px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+    margin: 0;
+
+    font-size: 20px;
+    line-height: 1;
+
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.modal-content {
+    margin-bottom: 32px;
+}
+
+.filter-section {
+    margin-bottom: 24px;
+    border-bottom: 2px solid #B4B4B4;
+    padding-bottom: 16px;
+}
+
+.filter-section h3 {
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 24px;
+    color: #31393C;
+}
+
+/* Сетка фильтров в 3 колонки */
+.filter-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 равные колонки */
+    gap: 18px 16px; /* Отступы между чекбоксами */
+}
+
+.filter-grid label {
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    gap: 16px;
+    padding: 2px 0;
+    font-size: 14px;
+    font-weight: 400;
+    cursor: pointer;
+    color: #555;
+}
+
+.modal-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.apply-btn, .filter-btn {
+    background-color: #ff6b00; /* Оранжевый как на фото */
+    color: white;
+    border: none;
+    padding: 12px 60px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.clear-btn {
+    position: absolute;
+    right: 32px;
+    background: none;
+    border-bottom: 2px solid #078691;
+    color: #078691;
+    cursor: pointer;
+    font-size: 16px;
+}
